@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKeluarga — Anggaran Rumah Tangga Keluarga Wijaya</title>
+<meta name="description" content="DompetKeluarga: anggaran rumah tangga Keluarga Wijaya, November 2026. Pantau pemasukan, pengeluaran, tabungan, dan tips hemat dalam Rupiah.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/dashboard"><span class="brand-mark">Rp</span><span class="brand-name">DompetKeluarga</span><span class="brand-sub">Keluarga Wijaya &middot; November 2026</span></a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/anggaran" data-route="anggaran">Anggaran</a>
+      <a href="#/transaksi" data-route="transaksi">Transaksi</a>
+      <a href="#/laporan" data-route="laporan">Laporan</a>
+      <a href="#/tips" data-route="tips">Tips Hemat</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p><strong>DompetKeluarga</strong> — anggaran rumah tangga Keluarga Wijaya, November 2026. Semua angka dalam Rupiah dan tersimpan di perangkat Anda (localStorage).</p>
+    <nav aria-label="Navigasi bawah">
+      <a href="#/dashboard">Dashboard</a> &middot;
+      <a href="#/anggaran">Anggaran</a> &middot;
+      <a href="#/transaksi">Transaksi</a> &middot;
+      <a href="#/laporan">Laporan</a> &middot;
+      <a href="#/tips">Tips Hemat</a>
+    </nav>
+    <p class="fine">Pemasukan Rp 12.500.000 &middot; Pengeluaran Rp 6.292.000 &middot; Sisa Rp 6.208.000 &middot; Tabungan bulan ini Rp 2.000.000</p>
+  </div>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/store.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/render.js"></script>
+<script src="js/router.js"></script>
+</body>
+</html>
